@@ -1,6 +1,6 @@
-# Réservation Terrain — smart sports field & gym booking
+# Smart Sports Booking — smart sports field & gym booking
 
-![CI](https://github.com/nader00001/reservationTerrain/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/nader00001/smart-sports-booking/actions/workflows/ci.yml/badge.svg)
 ![Java](https://img.shields.io/badge/Java-17-orange)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.1-6DB33F)
 ![Angular](https://img.shields.io/badge/Angular-19-DD0031)
